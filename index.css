@@ -1,0 +1,203 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {background-image: url("background.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+}
+
+/* Navbar Styling */
+.navbar {
+    background-color: #f7a6b8;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo h2 {
+    font-size: 24px;
+    color: white;
+}
+.navbar .logo h2 :hover
+{
+    transition: all 0.3s;
+    transform: scale(1.3);
+}
+
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.navbar .nav-links li {
+    margin: 0 15px;
+}
+
+.navbar .nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding: 10px 15px;
+    transition: background-color 0.3s;
+}
+
+.navbar .nav-links li a:hover {
+    background-color: #f54f6d;
+    border-radius: 5px;
+}
+
+/* Banner Section Styling */
+.banner {
+   
+    background-position: center;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #aa0027;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.banner-text h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+    color: #aa0027;
+
+}
+
+.banner-text p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.banner .btn {
+    background-color: #f7a6b8;
+    color: white;
+    padding: 15px 30px;
+    font-size: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.banner .btn:hover {
+    background-color: #f54f6d;
+     
+
+}
+
+/* Featured Cakes Section */
+.featured-cakes {
+    padding-top: 100px;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.featured-cakes h2 {
+    font-size: 32px;
+    color: #f7a6b8;
+    margin-bottom: 30px;
+}
+
+.cakes-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.cake {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 250px;
+    margin: 15px;
+    text-align: center;
+    padding:space-between;
+}
+
+.cake img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+
+}
+.cake:hover
+{
+    background-color:  #f54f6d;
+     transform:scale(1.3);
+    transition: all 0.3s;
+}
+.cake h3 {
+    font-size: 24px;
+    margin: 15px 0;
+    color: #f54f6d;
+}
+
+.cake p {
+    font-size: 16px;
+    color: #555;
+}
+
+/* Footer Section Styling */
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+/* Add responsiveness for smaller screens */
+@media (max-width: 768px) {
+    .banner-text h1 {
+        font-size: 36px;
+    }
+
+    .banner-text p {
+        font-size: 16px;
+    }
+
+    .cakes-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cake {
+        width: 80%;
+    }
+    
+}
+.about h1 {
+    font-size: 32px;
+    color: #f35a7b;
+    margin-bottom: 30px;
+    text-align: center;
+}
+.about p
+{
+    font-size: 22px;
+    color: #d74b6a;
+    margin-bottom: 30px;
+    justify-content: center;
+
+}
+.contact p{
+    text-align: center;
+    padding-left: 100px;
+}

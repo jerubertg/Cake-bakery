@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>admin page</title>
+	<link rel="stylesheet" type="text/css" href="feedback.css">
+</head>
+<body>
+	 <nav class="navbar">
+        <div class="logo">
+            <h2>Cake Heaven</h2>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="order_from.php">Order Now</a></li>
+            <li><a href="orderviewcustomer.html">View Orders</a></li>
+            
+            
+        </ul>
+    </nav>
+    
+
+    <!-- Banner Section -->
+    <section class="banner">
+        <div class="banner-text">
+            <form action="feedback.php" method="POST">
+                <input type="text" name="name" required placeholder="ENTER NAME">
+                <select name="mood" aria-placeholder="SELECT YOUR FEEDBACK MOOD">
+                    
+                    <option>SATISFIED</option>
+                    <option>NOT SATISFIED</option>
+                </select>
+                <textarea name="feedback" required placeholder="GIVE YOUR FEED BACK! :)"></textarea>
+              <button>SUBMIT</button> 
+            </form>
+            
+            
+        </div>
+    </section>
+    
+       
+
+   
+    
+
+    
+</body>
+</html>

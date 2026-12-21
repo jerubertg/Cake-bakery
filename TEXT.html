@@ -1,0 +1,38 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pop Animation on Text</title>
+  <style>
+    /* Define the animation */
+    @keyframes popAnimation {
+      0% {
+        opacity: 0;
+        transform: scale(y,1);
+      }
+      50% {
+        opacity: 1;
+        transform: scale(y,1.2);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(y,1);
+      }
+    }
+
+    /* Apply animation to the paragraph */
+    .pop-text {
+      font-size: 24px;
+      animation: popAnimation 2s ease-in-out backwards;
+    }
+  </style>
+</head>
+<body>
+
+  <p class="pop-text">This text will pop in with an animation!</p>
+
+</body>
+</html>

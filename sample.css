@@ -1,0 +1,51 @@
+/* Basic reset for margin and padding */
+body, ul {
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar styling */
+.navbar {
+    background-color: #222;
+    padding: 10px 0;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+}
+
+.navbar li {
+    margin: 0 15px;
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Glowing effect on hover */
+.navbar a:hover {
+    color: #ff1493; /* Pinkish color on hover */
+    text-shadow: 0 0 10px #ff1493, 0 0 20px #ff1493, 0 0 30px #ff1493, 0 0 40px #ff1493;
+}
+
+/* Glowing navbar effect */
+.navbar a {
+    text-shadow: 0 0 10px #00f, 0 0 20px #00f, 0 0 30px #00f, 0 0 40px #00f;
+}
+
+.navbar a:hover {
+    text-shadow: 0 0 20px #00f, 0 0 30px #00f, 0 0 40px #00f, 0 0 50px #00f;
+}
+
+/* Optional: Adding a subtle transition effect for smoother glow effect */
+.navbar a {
+    transition: text-shadow 0.3s ease-in-out, color 0.3s ease-in-out;
+}
