@@ -37,6 +37,7 @@ body {background-image: url("background.jpg");
 .navbar .nav-links {
     list-style: none;
     display: flex;
+    flex-wrap: wrap;
 }
 
 .navbar .nav-links li {
